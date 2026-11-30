@@ -8,7 +8,21 @@
 
 **Path:** _StreamLine Spotlight (B2C) · RouteLogic Velocity (B2B) · my own initiative_
 
-_One line on why you picked it._
+# Problem Hook & Value Proposition (Module 1)
+
+## Responses
+- **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** RouteLogic Velocity
+- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** Fall behind and probably loose customers
+- **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** Penn and Paper, own tools like SMS
+- **Problem hook, summarize the business risk and user pain into one urgent sentence.:** Need to make it more simpler and get back to its core value.
+- **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** For the users, operational simplicity, and a fastest tool on the market. Should split up in different modules
+
+## Cold-read your own hook
+- **Is the business risk high enough to justify a new initiative, a high-stakes threat, or a minor inconvenience?:** Feels like a justify initiative, as users are not able to work in a efficient way.
+- **Is the moment of misery a systemic problem or just an edge case?:** Looks like a systemic problem as all functions are build in one tool.
+- **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** Should remove the obsticles
+
+_One line on why you picked it. Quite similar to what I do at IKEA, with logistic
 
 ## 2. The strategic crisis
 
