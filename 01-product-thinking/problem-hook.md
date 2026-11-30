@@ -12,7 +12,7 @@
 
 ## Responses
 - **Chosen path, which scenario are you committing to? (StreamLine or RouteLogic, or your own):** RouteLogic Velocity
-- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** Fall behind and probably loose customers
+- **Strategic crisis, based on the brief, if the company does nothing for 12 months, what happens to its market position?:** We must solve the risk of losing our biggest customer and our daily users by addressing the clutter that makes a simple dispatch job feel hard.
 - **Moment of misery, what is the user likely doing outside the product (Google, spreadsheets, a competitor) because your tool isn’t serving them?:** Penn and Paper, own tools like SMS
 - **Problem hook, summarize the business risk and user pain into one urgent sentence.:** Need to make it more simpler and get back to its core value.
 - **Value proposition, based on the proposed initiative (Spotlight or Velocity), what is the new value and why is it urgent to launch now?:** For the users, operational simplicity, and a fastest tool on the market. Should split up in different modules
