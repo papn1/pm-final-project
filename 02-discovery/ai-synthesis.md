@@ -17,3 +17,8 @@
 - **Did the AI try to suggest features or a roadmap despite the constraints?:** Yes
 - **Logic leak / hallucination #1 (e.g., “AI suggested a new search bar feature, roadmap leak”):** More than one critical bug report
 - **Logic leak / hallucination #2:** No mention on the high impact bugs
+
+Product Health & Insights Summary
+Executive Summary
+
+The platform's backend capabilities, particularly its admin reporting, remain a genuine commercial strength, but the frontline driver experience is eroding trust in the product as a system of record. Critical stability and sync failures are pushing drivers and dispatchers toward shadow systems (texts, WhatsApp, paper manifests, screenshots), while accumulated feature breadth has buried the few actions users perform most. The tension is that technical unreliability and interface bloat compound each other, and together they now threaten adoption and at least one enterprise renewal.
