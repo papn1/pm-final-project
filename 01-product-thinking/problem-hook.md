@@ -48,7 +48,7 @@ _One urgent sentence fusing the business risk and the user pain, your pitch for 
 
 _Who it's for, the new value, and why it's urgent to launch now._
 
-> For **[who]**, we will **[value]** because **[urgent why]**.
+> For the users, operational simplicity, and a fastest tool on the market. Should split up in different modules
 
 ## 6. Cold-read self-review
 
