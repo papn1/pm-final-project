@@ -9,8 +9,9 @@
 
 ## Responses
 - **Write one feature from the map that, if an engineer asked “why is this a priority for our 12-week roadmap?”, you honestly could not give a strategic answer for.:** Does not state what i will solve and what the benefit is.
-- **Write one feature that looks “correct” for the app but has zero strategic weight, you have no idea if it helps the company make money or whether a single user actually asked for it.:** Quick-add water
-Favorite cup sizes, custom amounts, timestamps, and undo or edit.
+- **Write one feature that looks “correct” for the app but has zero strategic weight, you have no idea if it helps the company make money or whether a single user actually asked for it.:**Smart reminders
+Custom time windows, quiet hours, snooze, and goal-aware nudges.
+"I know i should drink more water, but are to busy"
 - **Compare V3 to your Step 1 baseline. What changed, and is the output objectively better, did the AI get smarter, or did your added PM knowledge (JTBD, effort/impact, retention) force it to be useful?:** V3 are more detail than V1, probably due to adding more PM knowledge.
 - **Key takeaway: how does this prove the PM’s role is to think while the AI’s role is to execute?:** AI learns to give answers base on the input.
 
