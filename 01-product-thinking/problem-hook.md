@@ -23,7 +23,7 @@
 - **Does the value proposition actually remove the obstacle you identified, or is it a generic feature?:** Should remove the obsticles
 
 
-_One line on why you picked it. Quite similar to what I do at IKEA, with logistic
+_One line on why you picked it. Quite similar to what I do at IKEA, with in logistics
 
 ## 2. The strategic crisis
 
