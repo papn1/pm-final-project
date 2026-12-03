@@ -30,7 +30,7 @@ _One line on why you picked it. Quite similar to what I do at IKEA, with logisti
 _The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
 We must solve the risk of losing our biggest customer and our daily users by addressing the clutter that makes a simple dispatch job feel hard.
 
-> If we do nothing for 12 months, the company will…
+> If we do nothing for 12 months, the company will… risks losing existing enterprise customers and potential new business to simpler, more user-friendly competitors. This could lead to declining revenue, loss of market share and a weakened competitive position, despite having a functionally powerful product.
 
 ## 3. The moment of misery
 
