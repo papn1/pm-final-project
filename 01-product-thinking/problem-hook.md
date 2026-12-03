@@ -48,7 +48,7 @@ _One urgent sentence fusing the business risk and the user pain, your pitch for 
 
 _Who it's for, the new value, and why it's urgent to launch now._
 
-> For the users, operational simplicity, and a fastest tool on the market. Should split up in different modules
+> For the users, operational simplicity, and a fastest tool on the market. To avoid mistakes during deliveries and risk of losing customers.
 
 ## 6. Cold-read self-review
 
@@ -56,9 +56,9 @@ _Read your hook back as a skeptical stakeholder. If you don't feel the urgency, 
 
 | Question | Your answer |
 |---|---|
-| Is the business risk high-stakes enough to justify a new initiative? | _____ |
-| Is the moment of misery systemic, or just an edge case? | _____ |
-| Does the value proposition actually remove the obstacle? | _____ |
+| Is the business risk high-stakes enough to justify a new initiative? | Yes |
+| Is the moment of misery systemic, or just an edge case? | Misery is systemic |
+| Does the value proposition actually remove the obstacle? | Yes, should remove the obstacles |
 
 ## 7. Finalized hypothesis _(complete in Module 3)_
 
